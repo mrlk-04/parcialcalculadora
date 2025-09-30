@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculadora.Maestro"
+             Title="Maestro">
+    <VerticalStackLayout>
+        <Label 
+            Text="PARCIAL"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            FontSize="30"
+            FontAttributes="Bold"/>
+        
+        <Button Text="Calculadora"
+                Clicked="Button_Clicked"
+                Background="Red"
+                BorderWidth="50"
+                TextColor="Black"
+                Margin="20"/>
+        
+        <Button Text="Paguemos"
+                Clicked="Button_Clicked_1"
+                Background="Green"
+                BorderWidth="50"
+                TextColor="Black"
+                Margin="20"/>
+
+        <Button Text="Mi Tematica"
+                Clicked="Button_Clicked_2"
+                Background="Blue"
+                BorderWidth="50"
+                TextColor="Black"
+                Margin="20"/>
+
+        <Button Text="Mis Materiales"
+                Clicked="Button_Clicked_3"
+                Background="Yellow"
+                BorderWidth="50"
+                TextColor="Black"
+                Margin="20"/>
+
+    </VerticalStackLayout>
+</ContentPage>

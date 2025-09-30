@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculadora.Views.CalculadoraPage"
+             Title="Mi Calculadora"
+             BackgroundColor="Grey">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <!-- Pantalla de resultados -->
+        <Frame CornerRadius="12" Padding="15" BackgroundColor="White" HasShadow="True">
+            <Label x:Name="lblResultado"
+                   Text="0"
+                   FontSize="36"
+                   HorizontalOptions="End"
+                   VerticalOptions="Center"
+                   TextColor="Black"/>
+        </Frame>
+
+        <!-- Teclado de la calculadora -->
+        <Grid RowSpacing="10" ColumnSpacing="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Fila 1 -->
+            <Button Text="C" Grid.Row="0" Grid.Column="0" BackgroundColor="#FF6B6B" TextColor="White" Clicked="OnClear"/>
+            <Button Text="±" Grid.Row="0" Grid.Column="1" BackgroundColor="#BDBDBD" Clicked="OnSignChange"/>
+            <Button Text="%" Grid.Row="0" Grid.Column="2" BackgroundColor="#BDBDBD" Clicked="OnOperation"/>
+            <Button Text="÷" Grid.Row="0" Grid.Column="3" BackgroundColor="#FFA726" TextColor="White" Clicked="OnOperation"/>
+
+            <!-- Fila 2 -->
+            <Button Text="7" Grid.Row="1" Grid.Column="0" Clicked="OnNumber"/>
+            <Button Text="8" Grid.Row="1" Grid.Column="1" Clicked="OnNumber"/>
+            <Button Text="9" Grid.Row="1" Grid.Column="2" Clicked="OnNumber"/>
+            <Button Text="×" Grid.Row="1" Grid.Column="3" BackgroundColor="#FFA726" TextColor="White" Clicked="OnOperation"/>
+
+            <!-- Fila 3 -->
+            <Button Text="4" Grid.Row="2" Grid.Column="0" Clicked="OnNumber"/>
+            <Button Text="5" Grid.Row="2" Grid.Column="1" Clicked="OnNumber"/>
+            <Button Text="6" Grid.Row="2" Grid.Column="2" Clicked="OnNumber"/>
+            <Button Text="−" Grid.Row="2" Grid.Column="3" BackgroundColor="#FFA726" TextColor="White" Clicked="OnOperation"/>
+
+            <!-- Fila 4 -->
+            <Button Text="1" Grid.Row="3" Grid.Column="0" Clicked="OnNumber"/>
+            <Button Text="2" Grid.Row="3" Grid.Column="1" Clicked="OnNumber"/>
+            <Button Text="3" Grid.Row="3" Grid.Column="2" Clicked="OnNumber"/>
+            <Button Text="+" Grid.Row="3" Grid.Column="3" BackgroundColor="#FFA726" TextColor="White" Clicked="OnOperation"/>
+
+            <!-- Fila 5 -->
+            <Button Text="0" Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" Clicked="OnNumber"/>
+            <Button Text="." Grid.Row="4" Grid.Column="2" Clicked="OnNumber"/>
+            <Button Text="=" Grid.Row="4" Grid.Column="3" BackgroundColor="#29B6F6" TextColor="White" Clicked="OnCalculate"/>
+        </Grid>
+
+    </VerticalStackLayout>
+</ContentPage>

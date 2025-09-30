@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculadora.Views.ProfundizacionPage"
+             Title="2. Profundización"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="20">
+
+            <Label Text="Factores Clave del Café Colombiano" 
+                   FontSize="22" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" 
+                   Margin="0,10,0,5"/>
+
+            <VerticalStackLayout Spacing="10" Padding="15" BackgroundColor="#F0F0F0">
+
+                <Label Text="1. Geografía y Variedad" 
+                       FontSize="18" 
+                       FontAttributes="Bold"/>
+
+                <Label Text="El café crece en las montañas de los Andes. Se cultiva casi exclusivamente la variedad Arabica." 
+                       FontSize="15" LineHeight="1.3" Margin="0,5,0,0"/>
+
+                <Label Text="Variedad: Arabica" 
+                       FontSize="16" FontAttributes="Bold" Margin="0,10,0,0"/>
+                <Label Text="Ofrece notas suaves, dulces y una acidez brillante. Es más delicado, lo que asegura una cosecha de alta calidad." 
+                       FontSize="15" LineHeight="1.3"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="10" Padding="15" BackgroundColor="#F0F0F0">
+
+                <Label Text="2. Cosecha y Proceso" 
+                       FontSize="18" 
+                       FontAttributes="Bold"/>
+
+                <Label Text="Recolección Selectiva" 
+                       FontSize="16" FontAttributes="Bold" Margin="0,5,0,0"/>
+                <Label Text="Los recolectores solo eligen manualmente los granos que están perfectamente maduros (cerezas rojas). Esto es clave para la calidad." 
+                       FontSize="15" LineHeight="1.3"/>
+
+                <Label Text="Beneficio Húmedo (Lavado)" 
+                       FontSize="16" FontAttributes="Bold" Margin="0,10,0,0"/>
+                <Label Text="El método de procesamiento por lavado da como resultado un café más limpio y con sabores más definidos." 
+                       FontSize="15" LineHeight="1.3"/>
+            </VerticalStackLayout>
+
+            <Label Text="La dedicación manual en cada paso es lo que distingue el café de Colombia." 
+                   FontSize="14" FontAttributes="Italic" HorizontalOptions="Center" Margin="0,10,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

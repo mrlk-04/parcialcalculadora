@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            xmlns:local="clr-namespace:Calculadora.Views"
+            x:Class="Calculadora.Views.MiTematicaTabbedPage"
+            Title="Cafés del Mundo"
+            SelectedTabColor="Yellow"     UnselectedTabColor="#D7CCC8"   BarBackgroundColor="Black"   BarTextColor="White">
+
+    <local:IntroduccionPage Title="1. Introducción" IconImageSource="info_icon.png" />
+
+    <local:ProfundizacionPage Title="2. Profundización" IconImageSource="book_icon.png" />
+
+    <local:DestacadosPage Title="3. Destacados" IconImageSource="star_icon.png" />
+
+</TabbedPage>

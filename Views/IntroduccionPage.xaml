@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculadora.Views.IntroduccionPage"
+             Title="1. Introducción"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <Label Text="Historia del Café en Colombia " 
+                   FontSize="20" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" 
+                   Margin="0,10,0,5"/>
+
+            <CarouselView x:Name="CarouselImagenes" 
+                          HeightRequest="180" 
+                          IndicatorView="Indicator" 
+                          Loop="True"
+                          HorizontalOptions="FillAndExpand">
+
+                <CarouselView.ItemTemplate>
+                    <DataTemplate>
+                        <Image Source="{Binding .}" 
+                               Aspect="AspectFill" 
+                               HeightRequest="180" />
+                    </DataTemplate>
+                </CarouselView.ItemTemplate>
+            </CarouselView>
+
+            <IndicatorView x:Name="Indicator" 
+                           IndicatorColor="LightGray" 
+                           SelectedIndicatorColor="Black" 
+                           Margin="0,5"/>
+
+
+            <Label Text="El Tesoro que Venció la Montaña" 
+                   FontSize="16" 
+                   FontAttributes="Bold" 
+                   Margin="0,10,0,0"/>
+
+            <Label Text="El café llegó a Colombia con los sacerdotes jesuitas a principios del siglo XVIII. Durante décadas, su cultivo fue lento, pero las condiciones perfectas de clima y suelo en las montañas de los Andes lo convirtieron en un motor económico." 
+                   FontSize="15" 
+                   LineHeight="1.3"/>
+
+            <Label Text="En sus inicios, fueron los arrieros quienes cargaban los sacos de café a lomo de mula por los caminos difíciles, llevando el grano de las fincas a los puertos, lo que ayudó a crear la cultura cafetera actual." 
+                   FontSize="15" 
+                   LineHeight="1.3"/>
+
+            <Label Text="Hoy, Colombia se enfoca exclusivamente en el café de variedad Arabica, la más suave y aromática del mundo. Para proteger esta calidad y a los productores, en 1927 se fundó la Federación Nacional de Cafeteros (FNC)." 
+                   FontSize="15" 
+                   LineHeight="1.3"/>
+
+            <Label Text="El lema es simple: la calidad es lo más importante. Por eso, el grano sigue cosechándose a mano (recolección selectiva)." 
+                   FontSize="14" 
+                   FontAttributes="Italic"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

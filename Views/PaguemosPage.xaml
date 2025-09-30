@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculadora.Views.PaguemosPage"
+             Title="Paguemos"
+             BackgroundColor="#F0F0F0">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="Calculadora de Propinas"
+                   Style="{StaticResource Headline}"
+                   HorizontalOptions="Center"
+                   Margin="0,10,0,20" />
+            <!-- Formulario de entrada -->
+            <Frame  
+                   CornerRadius="10" 
+                   Padding="20" 
+                   Margin="0,0,0,20">
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="Información de la Cuenta" 
+                           Style="{StaticResource SubHeadline}"
+                           Margin="0,0,0,10" />
+
+                    <!-- Total de la cuenta -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="2*" />
+                            <ColumnDefinition Width="3*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="Total de la cuenta:"
+                               VerticalOptions="Center"
+                               Grid.Column="0" />
+
+                        <Entry x:Name="TotalCuentaEntry"
+                               Placeholder="0.00"
+                               Keyboard="Numeric"
+                               Grid.Column="1"
+                               TextChanged="OnEntryTextChanged" />
+                    </Grid>
+
+                    <!-- Número de integrantes -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="2*" />
+                            <ColumnDefinition Width="3*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="Número de integrantes:"
+                               VerticalOptions="Center"
+                               Grid.Column="0" />
+
+                        <Entry x:Name="IntegrantesEntry"
+                               Placeholder="1"
+                               Keyboard="Numeric"
+                               Grid.Column="1"
+                               TextChanged="OnEntryTextChanged" />
+                    </Grid>
+
+                    <!-- Porcentaje de propina -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="2*" />
+                            <ColumnDefinition Width="3*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="Porcentaje de propina:"
+                               VerticalOptions="Center"
+                               Grid.Column="0" />
+
+                        <Entry x:Name="PropinaPorcentajeEntry"
+                               Placeholder="15"
+                               Keyboard="Numeric"
+                               Grid.Column="1"
+                               TextChanged="OnEntryTextChanged" />
+                    </Grid>
+                    <!-- Botón calcular -->
+                    <Button Text="Calcular"
+                            BackgroundColor="#007ACC"
+                            TextColor="White"
+                            CornerRadius="8"
+                            HeightRequest="50"
+                            Margin="0,15,0,0"
+                            Clicked="OnCalcularClicked" />
+                    
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Resultados -->
+            <Frame x:Name="ResultadosFrame"
+                   BackgroundColor="{AppThemeBinding Light=#E8F5E8, Dark=#2D4A2D}" 
+                   CornerRadius="10" 
+                   Padding="20"
+                   IsVisible="False">
+                <VerticalStackLayout Spacing="12">
+
+                    <Label Text="Resultados del Cálculo" 
+                           Style="{StaticResource SubHeadline}"
+                           HorizontalOptions="Center"
+                           Margin="0,0,0,15" />
+
+                    <!-- Valor de la propina -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="2*" />
+                            <ColumnDefinition Width="3*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="Valor de la propina:"
+                               Grid.Column="0" />
+
+                        <Label x:Name="ValorPropinaLabel"
+                               Text="$0.00"
+                               FontAttributes="Bold"
+                               TextColor="#007ACC"
+                               Grid.Column="1" />
+                    </Grid>
+
+                    <!-- Valor propina por integrante -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="2*" />
+                            <ColumnDefinition Width="3*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="Propina por integrante:"
+                               Grid.Column="0" />
+
+                        <Label x:Name="PropinaPorIntegranteLabel"
+                               Text="$0.00"
+                               FontAttributes="Bold"
+                               TextColor="#007ACC"
+                               Grid.Column="1" />
+                    </Grid>
+
+                    <!-- Total con propina -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="2*" />
+                            <ColumnDefinition Width="3*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="Total con propina:"
+                               FontAttributes="Bold"
+                               Grid.Column="0" />
+
+                        <Label x:Name="TotalConPropinaLabel"
+                               Text="$0.00"
+                               FontAttributes="Bold"
+                               FontSize="18"
+                               TextColor="#28A745"
+                               Grid.Column="1" />
+                    </Grid>
+
+                    <!-- Total por integrante -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="2*" />
+                            <ColumnDefinition Width="3*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="Total por integrante:"
+                               FontAttributes="Bold"
+                               Grid.Column="0" />
+
+                        <Label x:Name="TotalPorIntegranteLabel"
+                               Text="$0.00"
+                               FontAttributes="Bold"
+                               FontSize="18"
+                               TextColor="#DC3545"
+                               Grid.Column="1" />
+                    </Grid>
+
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
